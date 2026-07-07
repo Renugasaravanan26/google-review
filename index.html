@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Google Review</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+text-align:center;
+padding-top:80px;
+}
+
+.container{
+background:white;
+width:450px;
+margin:auto;
+padding:30px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,.2);
+}
+
+button{
+width:220px;
+padding:15px;
+margin:10px;
+font-size:18px;
+cursor:pointer;
+border:none;
+border-radius:8px;
+}
+
+.good{
+background:#28a745;
+color:white;
+}
+
+.bad{
+background:#dc3545;
+color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>How was your experience?</h2>
+
+<p>Select one option</p>
+
+<button class="good" onclick="goodReview()">
+😊 Good Experience
+</button>
+
+<br>
+
+<button class="bad" onclick="badReview()">
+😞 Bad Experience
+</button>
+
+</div>
+
+<script>
+
+function goodReview(){
+
+window.location.href="https://g.page/r/CSSIKzjc2AkHEBE/review";
+
+}
+
+function badReview(){
+
+alert("Thank you! Please tell us what went wrong.");
+
+}
+
+</script>
+
+</body>
+
+</html>
